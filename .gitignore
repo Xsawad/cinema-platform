@@ -1,0 +1,14 @@
+node_modules/
+data/db.json
+data/cache/
+.env
+*.log
+.DS_Store
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+
+# نسخ احتياطي محلية لقاعدة المستخدمين
+data/db.json.bak
+data/db.json.bak.tmp

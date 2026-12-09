@@ -1,0 +1,25 @@
+{
+  "name": "cinema-platform",
+  "version": "5.0.1",
+  "private": true,
+  "description": "منصة سينمائية عربية بتصميم تحريري ومصادر مفتوحة",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node test/store.js && node test/tmdb.js && node test/e2e.js",
+    "doctor": "node test/doctor.js",
+    "admin": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "streaming",
+    "arabic",
+    "internet-archive",
+    "tvmaze",
+    "pwa"
+  ],
+  "license": "MIT"
+}
